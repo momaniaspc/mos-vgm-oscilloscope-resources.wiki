@@ -1,7 +1,7 @@
+# My VGM Oscilloscope View Resources *WIP* 
+### _**Check out the old [Google Doc](https://docs.google.com/document/d/e/2PACX-1vRfAMjqIPuyjfmBsirrz4swJvcBiHFHVT622L2W-tz9pKdCArZeP4Sb3O3Mo06VXmVaE1qxLnHixIkv/pub) too!**_
 
-# Check out the old [Google Doc](https://docs.google.com/document/d/e/2PACX-1vRfAMjqIPuyjfmBsirrz4swJvcBiHFHVT622L2W-tz9pKdCArZeP4Sb3O3Mo06VXmVaE1qxLnHixIkv/pub) too!
-
-All the software and sites I personally use to make my oscilloscope views.\
+This wiki contains the software and sites I personally use to make my oscilloscope views.\
 In order to make one, you'll need music files, a way to separate the channels/stems, and then the software to visualize them.
 
 Any sites or programs that I haven't downloaded from yet/used will have an asterisk [*] next to the name.\
@@ -64,35 +64,25 @@ You'll need the original files in order to get the stems.
 Foobar is a great program to start with, but there are also better options. You'll need certain components for it to separate stems.\
 I suggest you grab both the 32-bit and 64-bit versions.
 
-| Components | Format | Note |
-| :---: | :---: | --- |
-| [Video Game Music Decoder](https://www.foobar2000.org/components/view/foo_input_vgel)* | Multisystem | Combination of the 2 under this. |
-| [Game Emu Player](https://www.foobar2000.org/components/view/foo_gep) | Multisystem | 32-bit only. A jack-of-all-trades. |
-| [foo_input_vgm](https://ux.getuploader.com/foobar2000/download/248) | Multisystem | Generally for Sega consoles. Pairs well with vgmrips. qvgmsplit is easier and faster to use. |
+| Components | Note |
+| :---: | --- |
+| [Video Game Music Decoder](https://www.foobar2000.org/components/view/foo_input_vgel)* | Combination of the 2 under this. Player only, it seems. |
+| [Game Emu Player](https://www.foobar2000.org/components/view/foo_gep) | 32-bit only. A jack-of-all-trades. Supports a good amount of systems. |
+| [foo_input_vgm](https://ux.getuploader.com/foobar2000/download/248) | Generally for Sega consoles. Pairs well with vgmrips. qvgmsplit is easier and faster to use. |
 
 You can check out more components [here](https://www.foobar2000.org/components/tag/game+music). Not all of them can split files, but having a regular player is useful too.
 
-### Multi-format -> .wav
-| Program | Note |
-| :---: | --- |
-| [Multidumper](https://github.com/maxim-zhao/multidumper) | Command line only. |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+### Audio Format -> .wav Splitters
+Some of these can play music alongside splitting them. Some cant.
+| Program | System | Note |
+| :---: | :---: | --- |
+| [Multidumper](https://github.com/maxim-zhao/multidumper) | Multisystem | _**Command line only.** Not a player._ As of now this is my go-to for SNES tracks, but it can do .VGM, NES, and GB(C) too. Apparently the .vgm aspect is outdated. |
+| [qvgmsplit](https://github.com/nyanpasu64/qvgmsplit)| Multisystem | _Not a player._ My main program for splitting .VGM files. |
+| [Audio Overload](https://www.bannister.org/software/ao.htm)* | Multisystem | MacOS only... kinda. The current version is Mac only, but there is a very old Windows version available. Don't bother with it. |
+| [VG Music Studio](https://github.com/Kermalis/VGMusicStudio) | GBA, DS, Wii (apparently) | My go-to for DS, and mostly GBA. Quite tedious to export wavs, but you get used to it. SDATs are required for DS. |
+| [agbplay](https://github.com/ipatix/agbplay) | GBA | Typically what I use for GBA. Supports Sammy audio engine games.|
 
-| Program | Note |
-| :---: | --- |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-
-| Program | Note |
-| :---: | --- |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Program | System | Note |
+| :---: | :---: | --- |
+| [text](url) | | |
+| [text](url) | | |
