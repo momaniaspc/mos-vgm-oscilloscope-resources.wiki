@@ -72,7 +72,7 @@ I suggest you grab both the 32-bit and 64-bit versions.
 
 You can check out more components [here](https://www.foobar2000.org/components/tag/game+music). Not all of them can split files, but having a regular player is useful too.
 
-### Audio Format -> .wav Splitters
+### Audio Format -> .WAV Splitters
 Some of these can play music alongside splitting them. Some cant.
 | Program | System | Note |
 | :---: | :---: | --- |
@@ -80,8 +80,12 @@ Some of these can play music alongside splitting them. Some cant.
 | [qvgmsplit](https://github.com/nyanpasu64/qvgmsplit)| Multisystem | _Not a player._ My main program for splitting .VGM files. |
 | [Audio Overload](https://www.bannister.org/software/ao.htm)* | Multisystem | MacOS only... kinda. The current version is Mac only, but there is a very old Windows version available. Don't bother with it. |
 | [VG Music Studio](https://github.com/Kermalis/VGMusicStudio) | GBA, DS, Wii (apparently) | My go-to for DS, and mostly GBA. Quite tedious to export wavs, but you get used to it. SDATs are required for DS. |
-| [agbplay](https://github.com/ipatix/agbplay) | GBA | Typically what I use for GBA. Supports Sammy audio engine games.|
+| [agbplay](https://github.com/ipatix/agbplay) | GBA | Typically what I use for GBA. Supports Sammy audio engine games. |
+| [Duckstation w/ Multi Channel Export](https://infu.mmm.page/music-software-ps1-nerdy#b-417275) | PS1 | This is a "custom" version of the Duckstation emulator that will dump every audio channel into separate wavs instead of just one. The link goes to a guide by INFU on how to compile this version on your own. If you _really_ can't figure it out, contact me on Discord and I can just give you a pre-compiled version. |
+| [text](url) | | |
 
+
+### MIDI Converters
 | Program | System | Note |
 | :---: | :---: | --- |
 | [text](url) | | |
