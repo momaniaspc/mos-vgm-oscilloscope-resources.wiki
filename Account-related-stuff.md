@@ -1,6 +1,7 @@
 Other stuff related to my accounts will be placed here.
 
-[Tiktok](https://www.tiktok.com/@momaniaspc), [Instagram](https://www.instagram.com/momaniaspc/), [Youtube](https://www.youtube.com/@momaniaspc), my Discord is just "momania". DM me on Tiktok first though! I probably won't bite.
+### Accounts
+Here's my [Tiktok](https://www.tiktok.com/@momaniaspc), [Instagram](https://www.instagram.com/momaniaspc/), and [Youtube](https://www.youtube.com/@momaniaspc). My Discord is just "momania". DM me on Tiktok first though! I probably won't bite.
 
 ### [Oscilloscope Backlog](https://youtube.com/playlist?list=PL8kdp-8EunYY8hANIoajgmeQ238lmOpV8&si=49mIoDWPzGJ4kcRk)
 This is a playlist of the songs I personally want to make a video on at some point, if you're curious.
