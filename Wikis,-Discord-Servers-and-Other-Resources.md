@@ -1,4 +1,4 @@
-Just gonna dump a few things here for now. I'll hopefully organize them properly later. \
+Just gonna dump a few things here for now. I'll hopefully organize them properly later. 
 
 _Check these first 2 at the very least._ \
 [Architecture of Consoles](https://www.copetti.org/writings/consoles/) If you know very little about the sound capabilities of old consoles, this website is your friend. \
