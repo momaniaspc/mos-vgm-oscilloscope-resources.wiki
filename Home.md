@@ -85,14 +85,30 @@ Some of these can play music alongside splitting them. Some cant.
 | [SPCPlay](https://github.com/dgrfactory/spcplay) | SNES | Most likely the highest accuracy SNES player here. Has many options, like disabling channel envelopes. It exports WAVs in an odd manner, causing them to not line up very well, however.|
 
 
-## MIDI Stuff
+### MIDI Stuff
 I don't know how to use FL Studio yet, so I've been using other programs to deal with MIDI. Just use an actual DAW for editing and exporting, lol.
-| Program | System(?) | Note |
-| :---: | :---: | --- |
-| [VGMTrans](https://github.com/vgmtrans/vgmtrans) | Multisystem | I don't export to MIDI very much these days, but this is **the** program to do it with. It even has GBA and DS support. Results vary heavily depending on the system. |
-| [KeppyMidiConverter](https://github.com/froggie3/KMC) | MIDI | A MIDI player with sf2/dls support. Surprisingly hard to find something like this. Exporting single MIDI channels is annoying, but that's what OmniConverter is for. |
-| [OmniConverter](https://github.com/BlackMIDIDevs/OmniConverter) | MIDI | This is able to convert MIDI channels into separate WAVs. It doesn't actually play MIDI, though. That's what KeppyMidiConverter is for. |
+| Program |  Note |
+| :---: | --- |
+| [VGMTrans](https://github.com/vgmtrans/vgmtrans) | This program takes games (or the music files) and lets you convert the music to MIDI and sf2/dls. I don't export to MIDI very much these days, but this is **the** program to do it with. It even has GBA and DS support. Results vary heavily depending on the system. |
+| [KeppyMidiConverter](https://github.com/froggie3/KMC) |  A regular MIDI player with sf2/dls support. Surprisingly hard to find something like this. Exporting single MIDI channels is annoying, but that's what OmniConverter is for. |
+| [OmniConverter](https://github.com/BlackMIDIDevs/OmniConverter) |  This is able to convert MIDI channels into separate WAVs. It doesn't actually play MIDI, though. That's what KeppyMidiConverter is for. |
 | [SynthFont 1](https://www.synthfont.com/) | MIDI | It's a _very_ clunky program, but I've used it a lot to convert to WAVs in the past. |
 
 Check out the [vgmdocs](https://loveemu.github.io/vgmdocs/) by loveemu for _**way**_ more options to convert to MIDI. \
 If those somehow aren't enough for you, check out the software ValleyBell created for MIDI conversion [here](https://github.com/ValleyBell/MidiConverters).
+
+# Tracker Stuff
+| Program | Note |
+| :---: | --- |
+| [Furnace](https://github.com/tildearrow/furnace) | A multi-system chiptune tracker. It can do multi-channel export as well. Doesn't allow importing regular game music files, though. I'll use this for user-created chiptune covers. |
+| [DN-Famitracker](https://github.com/Dn-Programming-Core-Management/Dn-FamiTracker) | Similarly to Furnace, it's a tracker made specifically for NES/Famicom music. Same use case. |
+| [OpenMPT](https://openmpt.org/) | A general tracker. I use this to export any modules I find. |
+| [xmplay](https://support.xmplay.com/) | A standard music player with tracker support. I use this to get background footage of its tracker roll. |
+
+# N64
+Don't. Just don't bother with this system yet, lmfao. Unless you can edit MIDI well, I don't think it's worth it. \
+I'm putting these here regardless.
+| Program | Note |
+| :---: | --- |
+|[N64 Tools Suite](https://github.com/jombo23/N64-Tools)| Contains multiple tools for extracting MIDI from N64 music (among other things). The results are not good from what I've tried. |
+| [Tracker64](https://github.com/M0liusX/tracker64)* | IDK TBH -_- |
