@@ -92,7 +92,7 @@ I don't know how to use FL Studio yet, so I've been using other programs to deal
 | [VGMTrans](https://github.com/vgmtrans/vgmtrans) | This program takes games (or the music files) and lets you convert the music to MIDI and sf2/dls. I don't export to MIDI very much these days, but this is **the** program to do it with. It even has GBA and DS support. Results vary heavily depending on the system. |
 | [KeppyMidiConverter](https://github.com/froggie3/KMC) |  A regular MIDI player with sf2/dls support. Surprisingly hard to find something like this. Exporting single MIDI channels is annoying, but that's what OmniConverter is for. |
 | [OmniConverter](https://github.com/BlackMIDIDevs/OmniConverter) |  This is able to convert MIDI channels into separate WAVs. It doesn't actually play MIDI, though. That's what KeppyMidiConverter is for. |
-| [SynthFont 1](https://www.synthfont.com/) | MIDI | It's a _very_ clunky program, but I've used it a lot to convert to WAVs in the past. |
+| [SynthFont 1](https://www.synthfont.com/) | It's a _very_ clunky program, but I've used it a lot to convert MIDI to WAVs in the past. |
 
 Check out the [vgmdocs](https://loveemu.github.io/vgmdocs/) by loveemu for _**way**_ more options to convert to MIDI. \
 If those somehow aren't enough for you, check out the software ValleyBell created for MIDI conversion [here](https://github.com/ValleyBell/MidiConverters).
