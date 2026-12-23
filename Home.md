@@ -1,5 +1,4 @@
-# My VGM Oscilloscope View Resources *WIP* 
-### _**Check out the old [Google Doc](https://docs.google.com/document/d/e/2PACX-1vRfAMjqIPuyjfmBsirrz4swJvcBiHFHVT622L2W-tz9pKdCArZeP4Sb3O3Mo06VXmVaE1qxLnHixIkv/pub) too!**_
+# My VGM Oscilloscope View Resources
 
 This wiki contains the software and sites I personally use to make my oscilloscope views.\
 In order to make one, you'll need music files, a way to separate the channels/stems, and then the software to visualize them.
