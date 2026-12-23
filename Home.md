@@ -72,7 +72,7 @@ I suggest you grab both the 32-bit and 64-bit versions.
 
 You can check out more components [here](https://www.foobar2000.org/components/tag/game+music). Not all of them can split files, but having a regular player is useful too.
 
-### Audio Format -> .WAV Splitters
+### Standalone Audio Format to .WAV Splitters
 Some of these can play music alongside splitting them. Some cant.
 | Program | System | Note |
 | :---: | :---: | --- |
@@ -82,11 +82,17 @@ Some of these can play music alongside splitting them. Some cant.
 | [VG Music Studio](https://github.com/Kermalis/VGMusicStudio) | GBA, DS, Wii (apparently) | My go-to for DS, and mostly GBA. Quite tedious to export wavs, but you get used to it. SDATs are required for DS. |
 | [agbplay](https://github.com/ipatix/agbplay) | GBA | Typically what I use for GBA. Supports Sammy audio engine games. |
 | [Duckstation w/ Multi Channel Export](https://infu.mmm.page/music-software-ps1-nerdy#b-417275) | PS1 | This is a "custom" version of the Duckstation emulator that will dump every audio channel into separate wavs instead of just one. The link goes to a guide by INFU on how to compile this version on your own. If you _really_ can't figure it out, contact me on Discord and I can just give you a pre-compiled version. |
-| [text](url) | | |
+| [SPCPlay](https://github.com/dgrfactory/spcplay) | SNES | Most likely the highest accuracy SNES player here. Has many options, like disabling channel envelopes. It exports WAVs in an odd manner, causing them to not line up very well, however.|
 
 
-### MIDI Converters
-| Program | System | Note |
+## MIDI Stuff
+I don't know how to use FL Studio yet, so I've been using other programs to deal with MIDI. Just use an actual DAW for editing and exporting, lol.
+| Program | System(?) | Note |
 | :---: | :---: | --- |
-| [text](url) | | |
-| [text](url) | | |
+| [VGMTrans](https://github.com/vgmtrans/vgmtrans) | Multisystem | I don't export to MIDI very much these days, but this is **the** program to do it with. It even has GBA and DS support. Results vary heavily depending on the system. |
+| [KeppyMidiConverter](https://github.com/froggie3/KMC) | MIDI | A MIDI player with sf2/dls support. Surprisingly hard to find something like this. Exporting single MIDI channels is annoying, but that's what OmniConverter is for. |
+| [OmniConverter](https://github.com/BlackMIDIDevs/OmniConverter) | MIDI | This is able to convert MIDI channels into separate WAVs. It doesn't actually play MIDI, though. That's what KeppyMidiConverter is for. |
+| [SynthFont 1](https://www.synthfont.com/) | MIDI | It's a _very_ clunky program, but I've used it a lot to convert to WAVs in the past. |
+
+Check out the [vgmdocs](https://loveemu.github.io/vgmdocs/) by loveemu for _**way**_ more options to convert to MIDI. \
+If those somehow aren't enough for you, check out the software ValleyBell created for MIDI conversion [here](https://github.com/ValleyBell/MidiConverters).
